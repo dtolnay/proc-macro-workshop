@@ -13,7 +13,7 @@ name = "tests"
 path = "tests/progress.rs"
 
 [dev-dependencies]
-trybuild = { version = "1.0.108", features = ["diff"] }
+trybuild = { version = "1.0.125", features = ["diff"] }
 
 [dependencies]
 # TODO
